@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift-Cart</title>
+
+    <link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+
+</head>
+<body>
+    <header>
+        <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+        <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      
+     </div>
+     <p class="btn btn-ghost text-xl font-bold mx-40 text-violet-600">SwiftCart</p>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-bold">
+      <li class="text-purple-600"><a>Home</a></li>
+      <li><a onclick="loadProducts()" class="">Products</a></li>
+      <li><a>About</a></li>
+     
+      <li><a>Contact</a></li>
+        </ul>
+        </div>
+        <div class="navbar-end mx-30 ">
+        <i class="fa-solid fa-cart-shopping text-2xl text-violet-600  "></i>
+        </div>
+
+        </div>
+    </header>
+
+    <!-- Hero section -->
+
+   <section class="relative h-[500px] w-full overflow-hidden">
+
+            <!-- Background Image -->
+         <img 
+            src="/Assets/banner-image.png"
+            class="absolute inset-0  w-full h-full object-cover"
+            alt=" "
+        >
+
+        <!-- Dark overlay -->
+        <div class="absolute inset-0 
+              bg-gradient-to-r 
+              from-black/95
+              via-black/60
+              to-black/40">
+            </div>
+
+            <!-- Content -->
+            <div class="relative z-10 flex items-center h-full max-w-6xl mx-auto px-6">
+            <div class="text-white max-w-xl mx-20">
+            <h1 class="text-4xl font-bold mb-4 ">
+            Best Collection For You
+            </h1>
+            <p class="mb-6 text-sm text-gray-200">
+             Discover the latest trends in fashion, electronics, and more. 
+            shop with <br> confident and style at SwiftCart!
+            </p>
+            <button class="btn btn-primary">
+                Shop Now
+            </button>
+            </div>
+                 </div>
+
+        </section>
+
+    <section class="bg-gray-50 py-20">
+
+      <div class="max-w-6xl mx-auto px-6">
+
+      <!-- Section Title -->
+      <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold mb-4">Why Choose Us</h2>
+      <p class="text-gray-500">
+        We provide the best shopping experience with top-notch services.
+      </p>
+      </div>
+
+      <!-- Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <!-- Card 1 -->
+      <div class="relative bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition duration-300">
+        <div class="  absolute -top-6 left-4 w-14 h-14 flex items-center justify-center 
+                    bg-indigo-100 text-indigo-600 
+                    rounded-lg mb-6 text-xl">
+          <i class="fa-solid fa-truck"></i>
+        </div>
+        <h3 class="font-semibold text-lg mb-2 mt-4">Fast Delivery</h3>
+        <p class="text-gray-500 text-sm">
+          Get your orders delivered to your doorstep quickly and efficiently.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="relative bg-white p-8 pt-12 rounded-xl shadow-sm hover:shadow-lg transition duration-300">
+        <div class=" absolute -top-6 left-4 w-14 h-14 flex items-center justify-center 
+                    bg-indigo-100 text-indigo-600 
+                    rounded-lg mb-6 text-xl">
+          <i class="fa-solid fa-headphones"></i>
+        </div>
+        <h3 class="font-semibold text-lg mb-2 mt-4">24/7 Support</h3>
+        <p class="text-gray-500 text-sm">
+          Our support team is available around the clock to assist you.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="relative bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition duration-300">
+        <div class=" absolute -top-6 left-4 w-14 h-14 flex items-center justify-center 
+                    bg-indigo-100 text-indigo-600 
+                    rounded-lg mb-6 text-xl">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h3 class="font-semibold text-lg mb-2 mt-4">Secure Payment</h3>
+        <p class="text-gray-500 text-sm">
+          Experience safe and secure transactions with our encrypted systems.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="relative bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition duration-300">
+        <div class=" absolute -top-6 left-4 w-14 h-14 flex items-center justify-center 
+                    bg-indigo-100 text-indigo-600 
+                    rounded-lg mb-6 text-xl">
+          <i class="fa-solid fa-rotate"></i>
+        </div>
+        <h3 class="font-semibold text-lg mb-2 mt-4">Easy Returns</h3>
+        <p class="text-gray-500 text-sm">
+          Not satisfied? Return your products easily within 30 days.
+        </p>
+      </div>
+
+      </div>
+
+          </div>
+
+          </section>
+
+        </section>
+
+        <section class="py-16 bg-gray-100">
+          <div class="max-w-6xl mx-auto px-6">
+            <h2 class="font-bold text-2xl">Trending Now</h2>
+
+            <div id="trending-container"
+            class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            </div>
+          </div>
+
+        </section>
+
+      <section id="products-section" class="hidden py-16 bg-gray-50">
+        
+        <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold mb-8 text-center">Our Products</h2>
+
+        <div class="flex flex-wrap justify-center gap-4 mb-10">
+          <button onclick="filterProducts('all')" 
+          class="category-btn btn btn-outline btn-primary active-cat">All</button>
+
+          <button onclick="filterProducts('electronics')" 
+          class="category-btn btn btn-outline btn-primary">
+    Electronics
+  </button>
+  <button onclick="filterProducts('jewelery')" 
+          class="category-btn btn btn-outline btn-primary">
+    Jewelery
+  </button>
+   <button onclick="filterProducts('men\'s clothing')" 
+          class="category-btn btn btn-outline btn-primary">
+    Men's Clothing
+  </button>
+
+  <button onclick="filterProducts('women\'s clothing')" 
+          class="category-btn btn btn-outline btn-primary">
+    Women's Clothing
+  </button>
+        </div>
+
+        <div id="products-container"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        </div>
+
+        </div>
+
+      </section>
+
+ <script src="index.js"></script>
+</body>
+
+<footer class="footer sm:footer-horizontal bg-base-200 text-base-content p-10 bg-gray-800 text-white">
+  <div>
+    <h2 class="text-violet-400 font-bold text-2xl">SwiftCart</h2>
+    <p>your one stop shop for all fashion <br>and lifestyle needs.Quality products,fast <br> delivery,and excellent support</p>
+  
+  </div>
+  <nav>
+    <h6 class="footer-title">Quick Links</h6>
+    <a class="link link-hover">Home</a>
+    <a class="link link-hover">products</a>
+    <a class="link link-hover">About</a>
+    <a class="link link-hover">Contact</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Support</h6>
+    <a class="link link-hover">FAQ</a>
+    <a class="link link-hover">Shipping</a>
+    <a class="link link-hover">Returns</a>
+    <a class="link link-hover">Privacy Policy</a>
+  </nav>
+  <form>
+    <h6 class="footer-title">Subscribe to our Newsletter</h6>
+    <fieldset class="w-80">
+      <label class="">The latest news,articles,and resources <br> sent to your inbox weekly</label>
+      <div class="join mt-5 ">
+        <input
+          type="email"
+          placeholder="Enter your email"
+          class="input input-bordered join-item text-black rounded-lg " />
+        <button class="btn btn-primary join-item rounded-lg mx-2">Subscribe</button>
+      </div>
+    </fieldset>
+    
+  </form>
+
+  
+   
+  
+</footer>
+</html
